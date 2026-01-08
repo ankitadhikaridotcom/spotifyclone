@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spotify - Let's Rock</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li class="brand">
+            <img src="spotify-logo-spotify-social-media-icon-free-png.webp" alt="Spotify">
+            Spotify
+        </li>
+        <li>Home</li>
+        <li>About</li>
+    </ul>
+</nav>
+
+<div class="container">
+    <div class="songlist">
+        <h1>Let's Rock with Spotify</h1>
+
+        <div class="songitemcont">
+            <div class="songItems" data-index="0">
+                <img src="closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg">
+                <span>Let Me Love You</span>
+                <span class="songListplay">
+                    <span class="timestamp">00:15</span>
+                    <i class="fa-solid fa-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems" data-index="1">
+                <img src="closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg">
+                <span>Perfect</span>
+                <span class="songListplay">
+                    <span class="timestamp">00:15</span>
+                    <i class="fa-solid fa-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems" data-index="2">
+                <img src="closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg">
+                <span>Believer</span>
+                <span class="songListplay">
+                    <span class="timestamp">00:15</span>
+                    <i class="fa-solid fa-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems" data-index="3">
+                <img src="closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg">
+                <span>Shape of You</span>
+                <span class="songListplay">
+                    <span class="timestamp">00:15</span>
+                    <i class="fa-solid fa-play songItemPlay"></i>
+                </span>
+            </div>
+
+            <div class="songItems" data-index="4">
+                <img src="closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg">
+                <span>Thunder</span>
+                <span class="songListplay">
+                    <span class="timestamp">00:15</span>
+                    <i class="fa-solid fa-play songItemPlay"></i>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <div class="songbanner"></div>
+</div>
+
+<div class="bottom">
+    <div class="now-playing">Now Playing</div>
+    <div class="current-song" id="currentSongName">Select a song</div>
+    <input type="range" id="myprogressbar" value="0" min="0" max="100">
+    <div class="icons">
+        <i class="fa-solid fa-backward" id="previous"></i>
+        <i class="fa-solid fa-play" id="masterPlay"></i>
+        <i class="fa-solid fa-forward" id="next"></i>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
